@@ -1,0 +1,39 @@
+.bar {
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  background-color: #272727;
+  max-width: 100vw;
+  height: 15vh;
+}
+.items {
+  list-style-type: none;
+  display: flex;
+  font-size: 20px;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  width: 100%;
+}
+.btn {
+  width: 150px;
+  height: 60px;
+  font-size: 20px;
+  color: white;
+  background-color: #6366f1;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.item {
+  margin-right: 16px;
+}
+.website-logo {
+  align-self: center;
+  height: 50px;
+  margin-top: 14px;
+}
+.nav-link{
+    text-decoration: none;
+    color: white;
+}

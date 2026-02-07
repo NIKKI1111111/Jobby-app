@@ -1,0 +1,30 @@
+.bg-home {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  min-height: 80vh;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  min-height: 70vh;
+  width: 70vw;
+  padding: 50px;
+}
+.home-heading {
+  font-size: 85px;
+}
+.home-para {
+  font-size: 29px;
+  color: #7e858e;
+}
+.home-btn {
+  width: 150px;
+  height: 60px;
+  font-size: 20px;
+  color: white;
+  background-color: #6366f1;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}

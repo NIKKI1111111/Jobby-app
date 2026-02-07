@@ -1,0 +1,56 @@
+.job-card {
+  max-width: 90vw;
+  background-color: #202020;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+.company-logo {
+  height: 80px;
+}
+.logo-title {
+  display: flex;
+}
+.c-name {
+  font-size: 15px;
+  margin-bottom: 0px;
+  margin-top: 10px;
+}
+.star {
+  display: flex;
+  align-items: center;
+}
+.name-star {
+  margin-left: 10px;
+}
+.icon {
+  margin-right: 10px;
+  align-self: center;
+}
+.rate {
+  font-size: 18px;
+}
+.location-lpa {
+  display: flex;
+  justify-content: space-between;
+}
+.hrr {
+  width: 100%;
+}
+.loc {
+  margin-right: 10px;
+}
+.icons-mini {
+  display: flex;
+
+  width: 32%;
+  align-items: center;
+}
+.des {
+  font-size: 18px;
+}
+.des-para {
+  font-size: 12px;
+}

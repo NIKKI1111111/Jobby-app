@@ -1,0 +1,160 @@
+
+.jobs{
+   overflow-y: scroll;  
+   height: 100vh;
+}.jobs-bg {
+  background-color: black;
+  display: flex;
+  min-height: 100vh;
+  color: aliceblue;
+  min-width: 100vw;
+}
+.profile-filters {
+  min-width: 25vw;
+  background-color: black;
+}
+.profile-retry {
+  width: 150px;
+  height: 60px;
+  font-size: 20px;
+  color: white;
+  background-color: #6366f1;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+}
+.profile-card {
+  height: 30vh;
+  margin-bottom: 10px;
+}
+.emp-head {
+  font-weight: bold;
+  font-size: 20px;
+}
+.emp-item {
+  margin-left: 10px;
+}
+.box {
+  font-size: 20px;
+  margin-right: 20px;
+  width: 20px;
+  height: 18px;
+}
+
+.employment-list {
+  height: 25vh;
+  list-style-type: none;
+  font-size: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.salary-list {
+  height: 25vh;
+  list-style-type: none;
+  font-size: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.radio {
+  font-size: 20px;
+  margin-right: 20px;
+  width: 20px;
+  height: 18px;
+}
+.sal-head {
+  font-weight: bold;
+  font-size: 20px;
+}
+.sal-item {
+  margin-left: 10px;
+}
+hr {
+  width: 80%;
+}
+.jobs-list {
+  list-style-type: none;
+  width: 65vw;
+}
+.p-card {
+  background-image: url(https://assets.ccbp.in/frontend/react-js/profile-bg.png);
+  background-size: cover;
+  min-height: 100%;
+  width: 70%;
+  align-self: center;
+  margin-left: 45px;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.profile-pic {
+  height: 50px;
+  width: 50px;
+}
+.user {
+  font-size: 18px;
+  color: #4f46e5;
+  margin-bottom: 0px;
+}
+.bio {
+  font-size: 15px;
+  font-weight: bold;
+  color: #272727;
+}
+.search-input {
+  display: flex;
+  align-self: flex-start;
+  background: transparent;
+  width: 500px;
+  padding: 10px;
+  outline: none;
+  font-size: 16px;
+  color: #fff;
+  margin-left: 42px;
+  border-radius: 8px;
+  border: 1px solid #7e858e;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.text-nojobs {
+  text-align: center;
+}
+.search {
+  background-color: transparent;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  flex-grow: 1;
+  padding-left: 16px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 16px;
+  width: 450px;
+}
+
+.search-icon {
+  color: #fff;
+  font-size: 20px;
+}
+.search-button {
+  background: transparent;
+  border: none;
+}
+.no-jobs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
